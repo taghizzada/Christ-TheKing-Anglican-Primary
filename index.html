@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Christ the King Anglican Primary School</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+      <div
+        class="container mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-20"
+      >
+        <!-- Logo/School Name -->
+        <a
+          href="#"
+          class="flex items-center space-x-2 text-primary-navy tracking-tight"
+        >
+          <!-- Logo Image -->
+          <img
+            src="img/logo.jpeg"
+            alt="School Logo"
+            class="w-10 h-10 rounded-full"
+            onerror="this.onerror=null; this.src='https://placehold.co/40x40/1a4a75/FFFFFF?text=L';"
+          />
+          <!-- School Name Text -->
+          <span class="text-2xl font-extrabold"> CTK Primary </span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex space-x-6 text-gray-600 font-medium">
+          <a
+            href="#home"
+            class="hover:text-secondary-gold transition duration-200"
+            >Home</a
+          >
+          <a
+            href="#about"
+            class="hover:text-secondary-gold transition duration-200"
+            >About Us</a
+          >
+          <a
+            href="#statistics"
+            class="hover:text-secondary-gold transition duration-200"
+            >Statistics</a
+          >
+          <a
+            href="#gallery"
+            class="hover:text-secondary-gold transition duration-200"
+            >Gallery</a
+          >
+          <a
+            href="#contact"
+            class="text-primary-navy hover:text-secondary-gold transition duration-200"
+            >Contact</a
+          >
+        </nav>
+
+        <!-- Mobile Menu Button  -->
+        <button
+          id="mobile-menu-button"
+          class="md:hidden p-2 text-primary-navy focus:outline-none"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16m-7 6h7"
+            ></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu  -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-primary-navy transition-all duration-300"
+      >
+        <nav class="flex flex-col space-y-2 p-4 text-white">
+          <a
+            href="#home"
+            class="py-2 px-3 rounded-md hover:bg-secondary-gold hover:text-primary-navy"
+            onclick="toggleMobileMenu()"
+            >Home</a
+          >
+          <a
+            href="#about"
+            class="py-2 px-3 rounded-md hover:bg-secondary-gold hover:text-primary-navy"
+            onclick="toggleMobileMenu()"
+            >About Us</a
+          >
+          <a
+            href="#statistics"
+            class="py-2 px-3 rounded-md hover:bg-secondary-gold hover:text-primary-navy"
+            onclick="toggleMobileMenu()"
+            >Statistics</a
+          >
+          <a
+            href="#gallery"
+            class="py-2 px-3 rounded-md hover:bg-secondary-gold hover:text-primary-navy"
+            onclick="toggleMobileMenu()"
+            >Gallery</a
+          >
+          <a
+            href="#contact"
+            class="py-2 px-3 rounded-md hover:bg-secondary-gold hover:text-primary-navy"
+            onclick="toggleMobileMenu()"
+            >Contact</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      id="home"
+      class="relative h-[60vh] md:h-[80vh] rounded-b-xl shadow-2xl overflow-hidden"
+    >
+      <!-- Background Image -->
+      <img
+        src="img/school.png"
+        alt="Christ the King Anglican Primary School building with students"
+        class="absolute inset-0 w-full h-full object-cover z-0"
+        onerror="this.onerror=null; this.src='https://placehold.co/1200x800/1a4a75/FFFFFF/png?text=Image+Not+Found';"
+      />
+
+      <!-- Faded Overlay -->
+      <div
+        class="absolute inset-0 bg-white bg-opacity-70 flex items-center justify-center p-6 z-10"
+      >
+        <div class="text-center">
+          <h1
+            class="text-4xl sm:text-6xl font-black mb-4 tracking-tight leading-tight text-primary-navy"
+          >
+            Christ the King Anglican Primary
+          </h1>
+          <p class="text-xl sm:text-3xl font-light text-secondary-gold italic">
+            "Fostering faith, knowledge, and service."
+          </p>
+          <a
+            href="#contact"
+            class="mt-8 inline-block px-8 py-3 bg-primary-navy text-white font-bold rounded-full text-lg shadow-xl hover:bg-secondary-gold hover:text-primary-navy transition duration-300 transform hover:scale-105"
+          >
+            Enroll Today
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="py-16 md:py-24 bg-white">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl font-bold text-center text-primary-navy">
+          About Us
+        </h2>
+        <div class="separator"></div>
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+          <!-- Text Content -->
+          <div class="space-y-6 text-gray-700 order-2 md:order-1">
+            <h3 class="text-2xl font-semibold text-secondary-gold">
+              Rooted in Faith, Focused on Excellence
+            </h3>
+            <p>
+              Christ the King Anglican Primary is a proud Government Aided
+              institution dedicated to the holistic development of every
+              student. Located at **2 Rest House Alley, Dangriga Town**, we
+              strive to cultivate an environment where Christian values are the
+              foundation for academic excellence and personal growth.
+            </p>
+            <p>
+              Our mission is to empower children to become responsible, faithful
+              and productive members of society. We believe in nurturing the
+              whole child—intellectually, spiritually, socially and
+              physically—preparing them not just for the next grade, but for
+              life.
+            </p>
+            <a
+              href="#contact"
+              class="inline-block mt-4 text-primary-navy font-semibold hover:text-secondary-gold transition duration-200"
+            >
+              Contact us to learn more →
+            </a>
+          </div>
+
+          <div class="order-1 md:order-2 rounded-xl shadow-2xl overflow-hidden">
+            <img
+              src="img/school2.png"
+              alt="School"
+              class="w-full h-auto object-cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section id="statistics" class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl font-bold text-center text-primary-navy mb-12">
+          Our School at a Glance
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
+          <div
+            class="p-6 bg-white rounded-xl shadow-lg border-b-4 border-secondary-gold"
+          >
+            <p class="text-6xl font-extrabold text-primary-navy">262</p>
+            <p class="text-lg text-gray-600 uppercase tracking-widest mt-2">
+              Students
+            </p>
+          </div>
+          <div
+            class="p-6 bg-white rounded-xl shadow-lg border-b-4 border-secondary-gold"
+          >
+            <p class="text-6xl font-extrabold text-primary-navy">13</p>
+            <p class="text-lg text-gray-600 uppercase tracking-widest mt-2">
+              Teachers
+            </p>
+          </div>
+          <div
+            class="p-6 bg-white rounded-xl shadow-lg border-b-4 border-secondary-gold"
+          >
+            <p class="text-6xl font-extrabold text-primary-navy">5</p>
+            <p class="text-lg text-gray-600 uppercase tracking-widest mt-2">
+              Other Workers
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 md:py-24 bg-white">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl font-bold text-center text-primary-navy">
+          School Life Gallery
+        </h2>
+        <div class="separator"></div>
+
+        <div class="mt-12 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+          <div class="h-40 md:h-64 rounded-xl overflow-hidden shadow-md">
+            <img
+              src="img/students.jpg"
+              alt="Gallery image"
+              class="w-full h-full object-cover hover:scale-105 transition duration-500"
+            />
+          </div>
+          <div class="h-40 md:h-64 rounded-xl overflow-hidden shadow-md">
+            <img
+              src="img/students2.jpg"
+              alt="Gallery image"
+              class="w-full h-full object-cover hover:scale-105 transition duration-500"
+            />
+          </div>
+          <div class="h-40 md:h-64 rounded-xl overflow-hidden shadow-md">
+            <img
+              src="img/students3.jpg"
+              alt="Gallery image"
+              class="w-full h-full object-cover hover:scale-105 transition duration-500"
+            />
+          </div>
+          <div class="h-40 md:h-64 rounded-xl overflow-hidden shadow-md">
+            <img
+              src="img/students4.jpg"
+              alt="Gallery image"
+              class="w-full h-full object-cover hover:scale-105 transition duration-500"
+            />
+          </div>
+          <div
+            class="h-40 md:h-64 rounded-xl overflow-hidden shadow-md col-span-2 hidden lg:block"
+          >
+            <img
+              src="img/students5.png"
+              alt="Gallery image"
+              class="w-full h-full object-cover hover:scale-105 transition duration-500"
+            />
+          </div>
+          <div
+            class="h-40 md:h-64 rounded-xl overflow-hidden shadow-md col-span-2 hidden lg:block"
+          >
+            <img
+              src="img/school3.png"
+              alt="Gallery image"
+              class="w-full h-full object-cover hover:scale-105 transition duration-500"
+            />
+          </div>
+        </div>
+
+        <div class="text-center mt-12">
+          <a
+            href="#"
+            class="inline-block px-6 py-2 border-2 border-primary-navy text-primary-navy font-bold rounded-full hover:bg-primary-navy hover:text-white transition duration-300"
+          >
+            View More Photos
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-24 bg-gray-100">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-4xl font-bold text-center text-primary-navy">
+          Get In Touch
+        </h2>
+        <div class="separator"></div>
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Contact Info Card & Form -->
+          <div class="md:col-span-1 space-y-8">
+            <!-- Contact Info Card -->
+            <div
+              class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-secondary-gold"
+            >
+              <h3 class="text-2xl font-bold text-primary-navy mb-4">
+                School Details
+              </h3>
+              <div class="space-y-4 text-gray-700">
+                <p>
+                  <span class="font-semibold block text-secondary-gold"
+                    >Address:</span
+                  >
+                  2 Rest House Alley, Dangriga Town
+                </p>
+                <p>
+                  <span class="font-semibold block text-secondary-gold"
+                    >Phone:</span
+                  >
+                  615-7539
+                </p>
+                <p>
+                  <span class="font-semibold block text-secondary-gold"
+                    >Email:</span
+                  >
+                  <a href="mailto:aljay0230@yahoo.com" class="hover:underline"
+                    >aljay0230@yahoo.com</a
+                  >
+                </p>
+                <p>
+                  <span class="font-semibold block text-secondary-gold"
+                    >Contact Person:</span
+                  >
+                  Nancy Flores- Cruz
+                </p>
+                <p>
+                  <span class="font-semibold block text-secondary-gold"
+                    >Sector:</span
+                  >
+                  Government Aided
+                </p>
+              </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="bg-white p-8 rounded-xl shadow-lg">
+              <h3 class="text-2xl font-bold text-primary-navy mb-4">
+                Send Us a Message
+              </h3>
+              <form action="#" method="POST" class="space-y-4">
+                <input
+                  type="text"
+                  placeholder="Your Name"
+                  class="w-full p-3 border border-gray-300 rounded-lg focus:ring-secondary-gold focus:border-secondary-gold"
+                />
+                <input
+                  type="email"
+                  placeholder="Your Email"
+                  class="w-full p-3 border border-gray-300 rounded-lg focus:ring-secondary-gold focus:border-secondary-gold"
+                />
+                <textarea
+                  placeholder="Your Message"
+                  rows="4"
+                  class="w-full p-3 border border-gray-300 rounded-lg focus:ring-secondary-gold focus:border-secondary-gold"
+                ></textarea>
+                <button
+                  type="submit"
+                  class="w-full md:w-auto px-6 py-3 bg-primary-navy text-white font-bold rounded-lg hover:bg-secondary-gold hover:text-primary-navy transition duration-300"
+                >
+                  Submit Inquiry
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Map -->
+          <div
+            class="md:col-span-1 rounded-xl shadow-lg overflow-hidden h-96 map-container"
+          >
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3816.065053767504!2d-88.22316962538176!3d16.971350114658126!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f5da116935a7e15%3A0xeb493c5bf898540b!2sChrist%20The%20King%20Anglican%20Primary%20School!5e0!3m2!1sen!2spl!4v1764026818265!5m2!1sen!2spl"
+              width="100%"
+              height="100%"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-navy text-white py-8">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <p class="text-lg font-bold mb-2">
+          Christ the King Anglican Primary School
+        </p>
+        <p class="text-sm opacity-70">
+          "Fostering faith, knowledge, and service."
+        </p>
+
+        <p class="text-xs mt-6 opacity-50">
+          &copy; 2025 Christ the King Anglican Primary. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Link to JavaScript file -->
+    <script src="script.js"></script>
+  </body>
+</html>
